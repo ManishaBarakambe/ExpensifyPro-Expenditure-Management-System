@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="300" rx="20" fill="#0F1322" stroke="#312E5E" stroke-width="2"/>
+  <rect x="34" y="65" width="190" height="170" rx="16" fill="#1A1730" stroke="#F59E0B" stroke-width="1.5"/>
+  <circle cx="64" cy="98" r="14" fill="#D97706"/>
+  <text x="86" y="102" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">Frontend UI</text>
+  <text x="50" y="132" fill="#CBD5E1" font-family="sans-serif" font-size="11">• HTML5 + Tailwind CSS</text>
+  <text x="50" y="154" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Chart.js Visualizations</text>
+  <text x="50" y="176" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Fetch API (AJAX CRUD)</text>
+  <text x="50" y="198" fill="#FBBF24" font-family="sans-serif" font-size="11" font-weight="bold">• Light / Dark Theme</text>
+
+  <line x1="224" y1="150" x2="282" y2="150" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <polygon points="282,144 294,150 282,156" fill="#A855F7"/>
+  <text x="234" y="138" fill="#D8B4FE" font-family="sans-serif" font-size="10" font-weight="bold">JSON / POST</text>
+
+  <rect x="296" y="65" width="190" height="170" rx="16" fill="#1A1730" stroke="#A855F7" stroke-width="1.5"/>
+  <circle cx="326" cy="98" r="14" fill="#7C3AED"/>
+  <text x="348" y="102" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">PHP 8 Backend</text>
+  <text x="312" y="132" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Session Auth &amp; Bcrypt</text>
+  <text x="312" y="154" fill="#CBD5E1" font-family="sans-serif" font-size="11">• PDO Prepared Queries</text>
+  <text x="312" y="176" fill="#CBD5E1" font-family="sans-serif" font-size="11">• REST API (expenses_api)</text>
+  <text x="312" y="198" fill="#C084FC" font-family="sans-serif" font-size="11" font-weight="bold">• Profile &amp; Password Security</text>
+
+  <line x1="486" y1="150" x2="544" y2="150" stroke="#10B981" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <polygon points="544,144 556,150 544,156" fill="#10B981"/>
+  <text x="498" y="138" fill="#6EE7B7" font-family="sans-serif" font-size="10" font-weight="bold">SQL / PDO</text>
+
+  <rect x="558" y="65" width="170" height="170" rx="16" fill="#1A1730" stroke="#10B981" stroke-width="1.5"/>
+  <circle cx="588" cy="98" r="14" fill="#059669"/>
+  <text x="610" y="102" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">MySQL DB</text>
+  <text x="574" y="132" fill="#CBD5E1" font-family="sans-serif" font-size="11">• users (auth &amp; budget)</text>
+  <text x="574" y="154" fill="#CBD5E1" font-family="sans-serif" font-size="11">• categories &amp; recurring</text>
+  <text x="574" y="176" fill="#CBD5E1" font-family="sans-serif" font-size="11">• expenses (ledger)</text>
+  <text x="574" y="198" fill="#34D399" font-family="sans-serif" font-size="11" font-weight="bold">• Normalized InnoDB</text>
+</svg>

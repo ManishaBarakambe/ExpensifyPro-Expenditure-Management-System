@@ -1,0 +1,64 @@
+<svg viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A103C"/>
+      <stop offset="55%" stop-color="#2E1065"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="24" fill="url(#bgGrad)"/>
+  <circle cx="545" cy="72" r="95" fill="#A855F7" fill-opacity="0.16"/>
+  <circle cx="95" cy="365" r="110" fill="#10B981" fill-opacity="0.14"/>
+
+  <rect x="28" y="24" width="584" height="372" rx="16" fill="#0F1322" fill-opacity="0.88" stroke="#312E5E" stroke-width="1.5"/>
+  <circle cx="52" cy="46" r="6" fill="#F43F5E"/>
+  <circle cx="72" cy="46" r="6" fill="#F59E0B"/>
+  <circle cx="92" cy="46" r="6" fill="#10B981"/>
+  <rect x="120" y="38" width="245" height="16" rx="8" fill="#1E1B3A"/>
+  <text x="134" y="50" fill="#C4B5FD" font-family="sans-serif" font-size="10" font-weight="bold">localhost/ExpensifyPro_PHP_MySQL_v7/</text>
+
+  <rect x="48" y="76" width="170" height="74" rx="12" fill="#7C3AED"/>
+  <text x="62" y="98" fill="#EDE9FE" font-family="sans-serif" font-size="10" font-weight="bold">MONTHLY BUDGET</text>
+  <text x="62" y="126" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="bold">₹60,000</text>
+
+  <rect x="234" y="76" width="170" height="74" rx="12" fill="#1A1730" stroke="#3B3566"/>
+  <text x="248" y="98" fill="#A78BFA" font-family="sans-serif" font-size="10" font-weight="bold">TOTAL SPENT</text>
+  <text x="248" y="126" fill="#F472B6" font-family="sans-serif" font-size="20" font-weight="bold">₹30,849</text>
+
+  <rect x="420" y="76" width="172" height="74" rx="12" fill="#1A1730" stroke="#3B3566"/>
+  <text x="434" y="98" fill="#6EE7B7" font-family="sans-serif" font-size="10" font-weight="bold">SAFE BALANCE</text>
+  <text x="434" y="126" fill="#34D399" font-family="sans-serif" font-size="20" font-weight="bold">₹29,151</text>
+
+  <rect x="48" y="168" width="356" height="206" rx="14" fill="#1A1730" fill-opacity="0.78" stroke="#312E5E"/>
+  <text x="66" y="194" fill="#F8FAFC" font-family="sans-serif" font-size="12" font-weight="bold">Monthly Expenditure vs Budget</text>
+  <line x1="66" y1="342" x2="386" y2="342" stroke="#312E5E" stroke-width="1.5"/>
+
+  <rect x="82" y="246" width="24" height="96" rx="6" fill="url(#barViolet)"/>
+  <rect x="112" y="274" width="24" height="68" rx="6" fill="url(#barEmerald)"/>
+
+  <rect x="162" y="226" width="24" height="116" rx="6" fill="url(#barViolet)"/>
+  <rect x="192" y="258" width="24" height="84" rx="6" fill="url(#barEmerald)"/>
+
+  <rect x="242" y="210" width="24" height="132" rx="6" fill="url(#barViolet)"/>
+  <rect x="272" y="242" width="24" height="100" rx="6" fill="url(#barEmerald)"/>
+
+  <rect x="322" y="236" width="24" height="106" rx="6" fill="url(#barViolet)"/>
+  <rect x="352" y="278" width="24" height="64" rx="6" fill="url(#barEmerald)"/>
+
+  <rect x="420" y="168" width="172" height="206" rx="14" fill="#1A1730" fill-opacity="0.78" stroke="#312E5E"/>
+  <text x="436" y="194" fill="#F8FAFC" font-family="sans-serif" font-size="12" font-weight="bold">Categories</text>
+  <circle cx="506" cy="272" r="46" stroke="#2E2A4A" stroke-width="14"/>
+  <circle cx="506" cy="272" r="46" stroke="#A855F7" stroke-width="14" stroke-dasharray="145 290" stroke-linecap="round"/>
+  <circle cx="506" cy="272" r="46" stroke="#10B981" stroke-width="14" stroke-dasharray="75 290" stroke-dashoffset="-150" stroke-linecap="round"/>
+  <circle cx="506" cy="272" r="46" stroke="#F59E0B" stroke-width="14" stroke-dasharray="55 290" stroke-dashoffset="-230" stroke-linecap="round"/>
+  <text x="506" y="276" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">51.4%</text>
+  <text x="436" y="352" fill="#A78BFA" font-family="sans-serif" font-size="10">MySQL PDO • Real-time</text>
+</svg>
